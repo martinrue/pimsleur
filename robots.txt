@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pimsleur.martinrue.com/sitemap.xml
